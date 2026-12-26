@@ -1,4 +1,4 @@
-# Dados do Ementário: TRF4, 2025 e 2026
+# Dados do Ementário: TRF4, 2023, 2025 e 2026
 
 Este repositório só publica os arquivos de dados da pesquisa de jurisprudência. O site e o código ficam em
 [projeto-jurisprudencia](https://github.com/arthurbcanfild/projeto-jurisprudencia).
