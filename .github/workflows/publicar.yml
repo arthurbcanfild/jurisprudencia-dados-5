@@ -7,6 +7,6 @@ permissions: { contents: read, pages: write, id-token: write }
 concurrency: { group: publicar, cancel-in-progress: true }
 jobs:
   publicar:
-    uses: arthurbcanfild/projeto-jurisprudencia/.github/workflows/publicar-dados.yml@main
+    uses: arthurbcanfild/ementario/.github/workflows/publicar-dados.yml@main
     # só os anos com a coleta completa; acrescentar os outros aqui conforme terminarem
     with: { tribunais: "${{ inputs.tribunais || 'TRF4-2023 TRF4-2025 TRF4-2026 TJMS' }}" }
